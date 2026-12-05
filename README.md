@@ -1,5 +1,5 @@
-# js-landing-page-gfg
-#### <p>A responsive, draggable marquee slider built with HTML5, CSS3 with Grid/Flexbox layout, and vanilla JavaScript.</p>
+# js-marquee-slider-draggable
+#### <p>A responsive, draggable marquee slider built with HTML5, CSS3 with Grid/Flexbox layout, and vanilla JavaScript. A dependency-free infinite marquee slider with pause-on-hover and mouse/touch drag support.</p>
 
 ## Features
 - [x] Responsive design for various screen sizes
