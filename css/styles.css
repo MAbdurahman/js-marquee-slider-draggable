@@ -517,3 +517,19 @@ img {
    pointer-events: none;
    user-select: none;
 }
+
+.marquee-slider:hover .marquee-track,
+.marquee-slider.is-dragging .marquee-track {
+   animation-play-state: paused;
+}
+
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .marquee-track {
+      animation: none;
+   }
+}
