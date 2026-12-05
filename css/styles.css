@@ -26,7 +26,7 @@
 
 :root {
    /************************* fonts *************************/
-   --font-body: 'Montserrat', sans-serif;
+   --font-body: 'Mulish', sans-serif;
 
    /************************* fluid body text *************************/
    --fluid-body-text-p000: clamp(0.51rem, 0.13vi + 0.49rem, 0.64rem);
@@ -413,7 +413,7 @@ img {
 
 .main {
    width: 100%;
-   height: 100vh;
+   min-height: 100vh;
    display: flex;
    flex-direction: column;
    justify-content: center;
@@ -482,69 +482,38 @@ img {
         rgba(0, 0, 0, 1) 85%,
         rgba(0, 0, 0, 0)
    );
+   user-select: none;
 }
 
-.marquee-slider:active {
+.marquee-slider.is-dragging {
    cursor: grabbing;
+}
+
+.marquee-slider:focus-visible {
+   outline: 3px solid currentColor;
+   outline-offset: 4px;
 }
 
 .marquee-track {
    display: flex;
    width: max-content;
-   animation: marquee-left 30s linear infinite;
-}
-
-.marquee-slider--right .marquee-track {
-   animation-name: marquee-right;
+   will-change: transform;
 }
 
 .marquee-group {
    display: flex;
+   flex: 0 0 auto;
    align-items: center;
    gap: 48px;
    padding-right: 48px;
 }
 
 .marquee-group img {
+   display: block;
    width: 100px;
    height: 40px;
    flex: 0 0 auto;
    object-fit: contain;
    pointer-events: none;
    user-select: none;
-}
-
-.marquee-slider:hover .marquee-track,
-.marquee-slider.is-dragging .marquee-track {
-   animation-play-state: paused;
-}
-
-.marquee:hover .marquee-track,
-.marquee:focus-within .marquee-track {
-   animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-   .marquee-track {
-      animation: none;
-   }
-}
-
-/*===============================================================
-           keyframes
-==================================================================*/
-@keyframes marquee-left {
-   to {
-      transform: translateX(-50%);
-   }
-}
-
-@keyframes marquee-right {
-   from {
-      transform: translateX(-50%);
-   }
-
-   to {
-      transform: translateX(0);
-   }
 }

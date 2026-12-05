@@ -17,7 +17,6 @@
 	<link href="./css/styles.css" rel="stylesheet">
 	<!-- scripts -->
 	<script defer src="./js/scripts.js"></script>
-
 </head>
 <body>
 <main class="main">
@@ -34,7 +33,12 @@
 			</div>
 			<div class="marquee-sliders">
 				<!-- moves leftward -->
-				<section class="marquee-slider marquee-slider--left" aria-label="Trusted partners leftward">
+				<section
+						  class="marquee-slider"
+						  data-direction="left"
+						  tabindex="0"
+						  aria-label="Partner logos, scrollable with the left and right arrow keys"
+				>
 					<div class="marquee-track">
 						<div class="marquee-group">
 							<img alt="logo1" class="logo-left logo1"
@@ -74,7 +78,12 @@
 				</section>
 				
 				<!-- moves rightward -->
-				<section class="marquee-slider marquee-slider--right" aria-label="Trusted partners rightward">
+				<section
+						  class="marquee-slider"
+						  data-direction="right"
+						  tabindex="0"
+						  aria-label="Partner logos, scrollable with the left and right arrow keys"
+				>
 					<div class="marquee-track">
 						<div class="marquee-group">
 							<img alt="logo09" class="logo-right logo1"
@@ -118,6 +127,5 @@
 		</div>
 	</div>
 </main>
-
 </body>
 </html>
