@@ -22,3 +22,7 @@ https://github.com/MAbdurahman/js-marquee-slider-draggable.git
 
 ```
 <p>Then, in the browser open the index.html file</p>
+
+### [Live preview](https://js-marquee-slider-draggable.netlify.app/)
+
+<img width="800" height="376" alt="js-marquee-slider-draggable" src="https://github.com/user-attachments/assets/2aab4fb3-1a95-475e-b4ae-2b0d76b83b63" />
